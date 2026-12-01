@@ -7,11 +7,11 @@ def logar():
  email=input("\n EMAIL: ")
  senha=input(" SENHA: ")
 
- conexao = sqlite3.connect("clientes.db")
+ conexao = sqlite3.connect("chopy_db")
  cursor = conexao.cursor()
 
  cursor.execute(
-        "SELECT * FROM usuarios WHERE email = ? AND senha = ?",
+        "SELECT * FROM cliente WHERE email = ? AND senha = ?",
         (email, senha)
     )
 
